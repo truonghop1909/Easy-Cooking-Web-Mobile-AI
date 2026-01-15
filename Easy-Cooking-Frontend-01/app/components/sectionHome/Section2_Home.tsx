@@ -13,7 +13,7 @@ export default function Section2Home() {
   useEffect(() => {
     const fetchTopView = async () => {
       try {
-        const res = await fetch("/api/proxy/recipes/views/top", {
+        const res = await fetch("/api/proxy/recipes/likes/top", {
           cache: "no-store",
         });
 
@@ -30,7 +30,7 @@ export default function Section2Home() {
 
     const fetchTopLike = async () => {
       try {
-        const res = await fetch("/api/proxy/recipes/likes/top", {
+        const res = await fetch("/api/proxy/recipes/views/top", {
           cache: "no-store",
         });
 
